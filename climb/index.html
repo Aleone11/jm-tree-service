@@ -52,7 +52,8 @@ a{color:var(--gold2)}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:200px max(6vw,16px) 64px max(9vw,40px)}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14100ce6 0%,#14100cb3 40%,#14100c33 62%,#0000 75%),linear-gradient(180deg,#0006 0%,#0000 30%,#14100ce6 92%)}
-.hero>img{z-index:0}.hero::before{z-index:1}.hero .in{position:relative;z-index:2;max-width:640px}
+.hero>img{z-index:0}.hero::before{z-index:1}
+@media(min-width:901px){.hero{background:#14100c}.hero>img{left:34%;width:66%;object-position:center 35%}.hero::before{background:linear-gradient(90deg,#14100c 0%,#14100c 34%,#14100c99 42%,#14100c00 54%),linear-gradient(180deg,#0000 70%,#14100c99 100%)}.hero h1{text-shadow:0 2px 12px #0008}}.hero .in{position:relative;z-index:2;max-width:640px}
 .alt{display:inline-block;font:900 18px/1 "Big Shoulders Display",sans-serif;letter-spacing:.12em;color:#1c1306;background:var(--gold);padding:7px 12px;margin-bottom:18px}
 .hero h1{font-size:clamp(48px,6.4vw,96px);text-shadow:0 3px 18px #000a}
 .hero h1 span{color:var(--gold2)}
