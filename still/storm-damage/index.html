@@ -60,17 +60,23 @@ header.small .logo,header.open .logo{padding:6px 14px 8px;margin:-14px 0 -24px;b
 @media(max-width:600px){header .logo{padding:12px 18px 14px;margin:-14px 0 -116px;border-width:4px;border-radius:0 0 24px 24px}header .logo::after{inset:0 4px 4px;border-radius:0 0 18px 18px}header .logo img{height:156px}header.small .logo,header.open .logo{margin-bottom:-18px}header.small .logo img,header.open .logo img{height:54px}}
 .lt{display:light-dark(block,none)}
 header nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
-header nav a{color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap;font-size:16px}header nav{gap:18px!important;flex-wrap:nowrap!important}header .btn{white-space:nowrap}
+header nav{gap:2px!important;flex-wrap:nowrap!important;background:#12382a;border-radius:14px;padding:6px 8px;box-shadow:0 6px 16px #0002}header nav a{color:#eef2ec;text-decoration:none;font:600 17px/1 Saira,Archivo,sans-serif;white-space:nowrap;flex:none}header .btn{white-space:nowrap}
 @media(max-width:600px){header .btn{display:none}header .menu{margin-left:auto}}
-header nav a{position:relative;padding-block:6px;transition:color .2s}header nav a::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:3px;border-radius:3px;background:#b07a2c;transform:scaleX(0);transform-origin:left center;transition:transform .3s ease;pointer-events:none}header nav a:hover,header nav a:focus-visible,header nav a[aria-current=page]{color:light-dark(#7a4f17,#e0b06a)}header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-current=page]::after{transform:scaleX(1)}@media(max-width:1520px){header nav a::after{right:auto;width:48px;bottom:6px}}
+header nav a{position:relative;padding:12px 11px!important;transition:color .25s}
+header nav a::before,header nav a::after{content:"";position:absolute;width:11px;height:11px;border:2.5px solid #c98a3b;opacity:0;transition:left .3s,top .3s,right .3s,bottom .3s,opacity .3s;pointer-events:none}
+header nav a::before{left:6px;top:6px;border-right:0;border-bottom:0}header nav a::after{right:6px;bottom:6px;border-left:0;border-top:0}
+header nav a:hover,header nav a:focus-visible,header nav a[aria-current=page]{color:#e0b06a;outline:none}
+header nav a:hover::before,header nav a:focus-visible::before,header nav a[aria-current=page]::before{left:1px;top:0;opacity:1}
+header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-current=page]::after{right:1px;bottom:0;opacity:1}
+@media(max-width:1520px){header nav{align-items:stretch;background:#12382a!important;border-radius:0 0 14px 14px}header nav a{border-bottom:1px solid #ffffff1f!important;padding:15px 12px!important}header nav a::before{left:0}header nav a{align-self:flex-start;width:auto}header nav a::after{right:1px;left:auto}}
 @media(max-width:860px){header nav{display:none}header .btn{margin-left:auto}}
 .menu{display:none;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:10px;border:2px solid var(--ink);background:none;color:var(--ink);font:700 17px Saira,sans-serif;cursor:pointer}
 .menu::before{content:"";width:18px;height:12px;border-block:2px solid currentColor;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
-@media(max-width:1520px){header .wrap{position:relative}header nav{display:none;position:absolute;top:calc(100% + 14px);right:calc(-1*max(5vw,16px));left:calc(-1*max(5vw,16px));flex-direction:column;gap:0;background:var(--bg);padding:8px max(5vw,16px) 18px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px #0002;z-index:1}header nav a{padding:13px 0;font-size:19px;border-bottom:1px solid var(--line)}header.open nav{display:flex}.menu{display:inline-flex}header .btn{margin-left:auto}}
+@media(max-width:1520px){header .wrap{position:relative}header nav{display:none;position:absolute;top:calc(100% + 14px);right:calc(-1*max(5vw,16px));left:calc(-1*max(5vw,16px));flex-direction:column;gap:0;background:var(--bg);padding:8px max(5vw,16px) 18px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px #0002;z-index:1}header nav a{font-size:19px}header.open nav{display:flex}.menu{display:inline-flex}header .btn{margin-left:auto}}
 </style>
 <header><div class="wrap">
   <a class="logo" href="../index.html" aria-label="J&amp;M Tree Service home"><img id="logo" src="../img/logo.png" alt="J&amp;M Tree Service &amp; Property Maintenance"></a>
-  <nav aria-label="Main"><a href="../tree-work/index.html">Tree work</a><a href="../ice-dams/index.html">Ice dams</a><a href="../excavation-hydroseeding/index.html">Excavation &amp; hydroseeding</a><a href="../property-maintenance/index.html">Property care</a><a href="../storm-damage/index.html" aria-current="page">Storm 24/7</a><a href="../index.html#estimate">Free estimate</a></nav>
+  <nav aria-label="Main"><a href="../tree-work/index.html">Tree work</a><a href="../ice-dams/index.html">Ice dams</a><a href="../excavation-hydroseeding/index.html">Excavation &amp; hydroseeding</a><a href="../property-maintenance/index.html">Property care</a><a href="../storm-damage/index.html" aria-current="page">Storm 24/7</a></nav>
   <a class="btn go" href="tel:+13159827117">Call 315.982.7117</a>
   <button class="menu" id="mb" aria-expanded="false" aria-label="Open menu">Menu</button>
 </div></header>

@@ -21,7 +21,7 @@ PAGES = [
 
 def nav(prefix, est):
     links = "".join(f'<a href="{prefix}{slug}/index.html">{html.escape(label)}</a>' for slug, label in PAGES)
-    return f'<nav aria-label="Main">{links}<a href="{est}">Free estimate</a></nav>'
+    return f'<nav aria-label="Main">{links}</nav>'
 
 
 # 1. Home page menu and "learn more" links
