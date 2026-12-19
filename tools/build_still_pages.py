@@ -244,7 +244,7 @@ for slug, label in PAGES:
 </head>
 <body>
 
-{page_header}
+{page_header.replace(f'href="../{slug}/index.html"', f'href="../{slug}/index.html" aria-current="page"', 1)}
 
 {hero_css}
 {ba_css}
