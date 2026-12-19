@@ -30,7 +30,7 @@ html{scroll-padding-top:112px;scroll-behavior:smooth}
 <style>
 header{position:sticky;top:0;z-index:20;background:light-dark(#f6f4eef2,#0f1612f2);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
 header .wrap{display:flex;align-items:center;gap:20px}
-header .logo img{height:92px;width:auto}@media(max-width:600px){header .logo img{height:68px}}
+header .logo{flex:none;display:block}header .logo img{height:92px;width:auto;max-width:none}@media(max-width:600px){header .logo img{height:68px}}
 .lt{display:light-dark(block,none)}
 header nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
 header nav a{color:var(--ink);text-decoration:none;font-weight:600}
