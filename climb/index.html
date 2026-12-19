@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Website for a small-town tree service and property maintenance crew, laid out as a climb from the ground to the treetop. Each section is a height, from groundwork and lawns to roofs and the tree canopy, told through before, during and after job photos, with an altitude rope marker on the side and a free estimate form at the top. Rugged look in soil brown, forest green, steel blue and sky tones with tall condensed lettering.">
 <meta name="description" content="J&M Tree Service & Property Maintenance in Rome, NY. Tree removal, storm cleanup, ice dam steaming, excavation, drainage, hydroseeding and property care for homes and businesses.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--soil:#2b2118;--green:#12382a;--leaf:#2e9265;--steel:#2c3e4a;--sky:#0f2e45;--cream:#f4efe4;--gold:#c98a3b;--gold2:#e7b46a}
 *{box-sizing:border-box;min-width:0}
@@ -29,15 +29,15 @@ a{color:var(--gold2)}
 .top{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(4vw,16px);transition:background .3s,padding .3s}
 .top.solid{background:#14100cee;padding-block:8px;box-shadow:0 2px 0 #c98a3b}
 .top .logo{display:block;background:var(--cream);padding:8px 12px;border-radius:4px;box-shadow:5px 5px 0 var(--gold)}
-.top .logo img{height:86px;width:auto;transition:height .3s}
-.top.solid .logo img{height:52px}
-.top .btn{min-height:50px;font-size:20px}
-@media(max-width:600px){.top .logo img{height:62px}.top.solid .logo img{height:44px}.top .btn{font-size:17px;padding:0 16px}}
+.top .logo img{height:130px;width:auto;transition:height .3s}
+.top.solid .logo img{height:64px}
+.top .btn{min-height:64px;font-size:27px;padding:0 32px}
+@media(max-width:600px){.top .logo img{height:84px}.top.solid .logo img{height:50px}.top .btn{min-height:52px;font-size:19px;padding:0 16px}}
 </style>
 <header class="top" id="top"><a class="logo" href="#ground" aria-label="J&amp;M Tree Service, back to the start"><img src="img/logo.png" alt="J&amp;M Tree Service &amp; Property Maintenance"></a><a class="btn gold" href="tel:+13159827117">Call 315.982.7117</a></header>
 
 <style>
-.rope{position:fixed;left:max(1.6vw,10px);top:120px;bottom:40px;width:4px;z-index:25;background:repeating-linear-gradient(var(--gold) 0 8px,#8a5a1f 8px 12px);border-radius:4px}
+.rope{position:fixed;left:max(1.6vw,10px);top:170px;bottom:40px;width:4px;z-index:25;background:repeating-linear-gradient(var(--gold) 0 8px,#8a5a1f 8px 12px);border-radius:4px}
 .rope .climber{position:absolute;left:50%;bottom:0;width:22px;height:22px;margin-left:-11px;margin-bottom:-11px;border-radius:50%;background:var(--cream);border:4px solid var(--gold);box-shadow:0 0 0 4px #0006}
 .rope a{position:absolute;left:14px;transform:translateY(50%);white-space:nowrap;font:700 15px/1 "Big Shoulders Display",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);text-decoration:none;opacity:.55;padding:4px 6px;transition:opacity .2s,color .2s}
 .rope a::before{content:"";position:absolute;left:-17px;top:50%;width:10px;height:2px;background:var(--gold)}
@@ -49,14 +49,14 @@ a{color:var(--gold2)}
 <nav class="rope" aria-label="Climb the page"><span class="climber" id="climber"></span></nav>
 
 <style>
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:160px max(6vw,16px) 64px max(9vw,40px)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:200px max(6vw,16px) 64px max(9vw,40px)}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14100cf5 0%,#14100ce0 38%,#14100c55 60%,#0000 78%),linear-gradient(180deg,#0006 0%,#0000 30%,#14100ce6 92%)}
-.hero .in{position:relative;max-width:640px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14100ce6 0%,#14100cb3 40%,#14100c33 62%,#0000 75%),linear-gradient(180deg,#0006 0%,#0000 30%,#14100ce6 92%)}
+.hero>img{z-index:0}.hero::before{z-index:1}.hero .in{position:relative;z-index:2;max-width:640px}
 .alt{display:inline-block;font:900 18px/1 "Big Shoulders Display",sans-serif;letter-spacing:.12em;color:#1c1306;background:var(--gold);padding:7px 12px;margin-bottom:18px}
 .hero h1{font-size:clamp(48px,6.4vw,96px);text-shadow:0 3px 18px #000a}
 .hero h1 span{color:var(--gold2)}
-.hero p{font-size:20px;max-width:30em;margin:22px 0 28px;color:#f4efe4;text-shadow:0 2px 10px #000c}
+.hero p{font-size:clamp(19px,1.6vw,23px);font-weight:500;line-height:1.5;max-width:30em;margin:24px 0 30px;color:#fff;background:#14100cd0;border-left:5px solid var(--gold);padding:14px 20px;text-shadow:none}
 .row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .storm{display:inline-flex;align-items:center;gap:10px;color:var(--cream);font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
 .storm::before{content:"";width:10px;height:10px;border-radius:50%;background:#e2543a;box-shadow:0 0 0 0 #e2543a99;animation:p 1.8s infinite}
@@ -163,7 +163,7 @@ a{color:var(--gold2)}
 .summit{position:relative;padding:clamp(90px,11vw,150px) max(6vw,16px) 80px max(9vw,40px);overflow:hidden;background:var(--sky)}
 .summit>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
 .summit::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0f2e45cc,#0f2e45 70%)}
-.summit .in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.summit>video{z-index:0}.summit::before{z-index:1}.summit .in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
 .summit h2{font-size:clamp(50px,8vw,110px)}
 .summit .me{font-size:19px;color:#e6eef3}
 .facts{display:flex;flex-wrap:wrap;gap:24px;margin-top:22px;font-size:15px;color:#bcd0dc}
