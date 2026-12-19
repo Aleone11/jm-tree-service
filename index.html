@@ -19,10 +19,10 @@ a{color:var(--gt)}img,video{max-width:100%;display:block}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 32px;border-radius:10px;font:700 20px/1 Saira,Archivo,sans-serif;letter-spacing:.01em;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s}
-.go{background:var(--g);color:#fff;box-shadow:0 5px 0 #1a5a3c,0 10px 22px #0004}.go:hover{transform:translateY(-2px);box-shadow:0 7px 0 #1a5a3c,0 14px 26px #0005}.go:active{transform:translateY(3px);box-shadow:0 2px 0 #1a5a3c}
+.go{background:linear-gradient(110deg,var(--g) 42%,#5cc493 50%,var(--g) 58%) 100% 0/260% 100%;color:#fff;box-shadow:0 5px 0 #1a5a3c,0 10px 22px #0004;transition:transform .15s,box-shadow .15s,background-position .7s}.go:hover{background-position:0 0;transform:translateY(-3px);box-shadow:0 8px 0 #1a5a3c,0 16px 28px #0005}.go:active{transform:translateY(3px);box-shadow:0 2px 0 #1a5a3c}
 .ghost{border:2px solid currentColor;color:inherit;background:#ffffff14}.about .ghost,.svc .ghost{}.ghost:hover{background:#ffffff2a;transform:translateY(-2px)}
 a.btn[href^="tel:"]::before{content:"";width:20px;height:20px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z'/%3E%3C/svg%3E") center/contain no-repeat}
-a.btn[href^="#"]::after{content:"\2192";font-size:1.1em}
+a.btn[href^="#"]::after{content:"\2192";font-size:1.1em;transition:transform .2s}a.btn[href^="#"]:hover::after{transform:translateX(6px)}a.btn[href^="tel:"]:hover::before{animation:ring .6s}@keyframes ring{0%,100%{transform:rotate(0)}20%{transform:rotate(-16deg)}40%{transform:rotate(14deg)}60%{transform:rotate(-10deg)}80%{transform:rotate(6deg)}}
 @media(max-width:600px){.btn{min-height:56px;padding:0 22px;font-size:18px}header .btn{padding:0 16px;font-size:16px;min-height:48px}}
 :focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 html{scroll-padding-top:112px;scroll-behavior:smooth}
@@ -34,7 +34,10 @@ html{scroll-padding-top:112px;scroll-behavior:smooth}
 <style>
 header{position:sticky;top:0;z-index:20;background:light-dark(#f6f4eef2,#0f1612f2);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
 header .wrap{display:flex;align-items:center;gap:20px}
-header .logo{flex:none;display:block}header .logo img{height:92px;width:auto;max-width:none}@media(max-width:600px){header .logo img{height:68px}}
+header .logo{flex:none;display:block;align-self:flex-start;margin-top:-14px;position:relative;z-index:2}
+header .logo img{height:190px;width:auto;max-width:none;margin-bottom:-110px;background:var(--bg);padding:14px 22px 18px;border-radius:0 0 22px 22px;box-shadow:0 10px 24px #0003;transition:height .25s,margin .25s,padding .25s,box-shadow .25s}
+header.small .logo img{height:76px;margin-bottom:-14px;padding:6px 12px;box-shadow:none;border-radius:0 0 12px 12px}
+@media(max-width:600px){header .logo img{height:128px;margin-bottom:-70px;padding:10px 14px 12px}header.small .logo img{height:60px;margin-bottom:-14px}}
 .lt{display:light-dark(block,none)}
 header nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
 header nav a{color:var(--ink);text-decoration:none;font-weight:600}
@@ -49,7 +52,7 @@ header nav a:hover{color:var(--gt)}
 
 <style>
 .hero{background:var(--deep);color:#f3f1ea;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);min-height:min(72vh,680px)}
-.hero .txt{padding:clamp(40px,6vw,96px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero .txt{padding:clamp(130px,11vw,150px) max(5vw,16px) clamp(40px,6vw,80px);display:flex;flex-direction:column;justify-content:center;gap:18px}
 .hero h1{font-size:clamp(40px,5.6vw,72px);text-transform:uppercase;letter-spacing:-.01em}
 .hero h1 span{display:block;color:#8fdcb4;font-size:.48em;letter-spacing:0;margin-top:.3em}
 .hero p{font-size:19px;max-width:34em;margin:0;color:#d9e2dc}
@@ -58,7 +61,7 @@ header nav a:hover{color:var(--gt)}
 .hero .vid{position:relative;overflow:hidden;background:#0b231a}
 .hero .vid>video,.hero .vid>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .vid small{position:absolute;left:14px;bottom:12px;background:#000a;color:#fff;font-size:13px;padding:4px 10px;border-radius:4px}
-@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .vid{height:62vh;order:-1}}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .vid{height:56vh;order:-1}.hero .txt{padding-top:40px}}
 </style>
 <section class="hero" id="top">
   <div class="txt">
@@ -283,6 +286,7 @@ footer a{color:#fff}
 <script>
 {
 const $=i=>document.getElementById(i);
+const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('small',scrollY>80),{passive:true});
 // logo swaps for dark mode
 const dark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches};
 const setLogo=()=>{$('logo').src=dark()?'img/logo-light.png':'img/logo.png'};
