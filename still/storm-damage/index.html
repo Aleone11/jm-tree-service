@@ -102,7 +102,8 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 </style>
 <style>
 .lead{font-size:19px;max-width:44em;color:var(--mute);margin:0}
-.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.items{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+.items div{min-height:100%}
 .items div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
 .items h3{color:var(--gt);margin-bottom:.3em}.items p{margin:0;color:var(--mute)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px;counter-reset:s}
@@ -110,10 +111,15 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 .steps div::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font:800 22px/44px Saira,sans-serif;text-align:center}
 .steps h3{font-size:21px}.steps p{margin:0;color:var(--mute)}
 .alt{background:light-dark(#ecebe4,#121a15)}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.photos{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+@media(max-width:900px){.items,.photos{--c:2!important}}@media(max-width:560px){.items,.photos{--c:1!important}}
+.callcard{background:var(--deep);color:#eef2ec;border-radius:14px;padding:clamp(24px,3vw,40px);display:grid;gap:16px;align-content:start}
+.callcard h2{color:#fff;margin:0}.callcard .big{font:800 clamp(34px,4.5vw,52px)/1 Saira,sans-serif;color:#fff;text-decoration:none}
+.callcard p{margin:0;color:#c6d3cb}
 .photos figure{margin:0}.photos img,.photos video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#000}
 .photos figcaption{font-size:15px;color:var(--mute);margin-top:8px}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split>.photos{grid-column:1/-1}
 @media(max-width:860px){.split{grid-template-columns:1fr}}
 .safety{background:#2a1d0c;color:#f6ead6;border-left:6px solid var(--amber);border-radius:8px;padding:20px 24px;margin-top:24px}
 .safety h3{color:#f3c98a}.safety ul{margin:.4em 0 0;padding-left:20px}
@@ -124,16 +130,15 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 </style>
 <section class="hero" id="top"><div class="txt"><p class="crumb"><a href="../index.html">Home</a> / Storm damage 24/7</p><span class="storm" style="pointer-events:none">24/7 emergency response</span><h1>Storm damage 24/7<span>Rome, NY and the surrounding area</span></h1><p>Split trunks, hanging limbs and trees on fences, cars or roofs don't wait for business hours. Call us anytime and we'll come make it safe, then clean it up.</p><div class="row"><a class="btn go" href="../index.html#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div></div><div class="vid"><img src="../img/storm.jpg" alt="Storm-split tree with a broken limb hanging over a fence"></div></section>
 
-<section class="band"><div class="wrap split"><div><h2>Call anytime</h2>
-<p><a class="btn go" href="tel:+13159827117">Call 315.982.7117</a></p>
-<div class="safety"><h3>While you wait</h3><ul>
+<section class="band"><div class="wrap split">
+<div class="callcard"><h2>Call anytime, day or night</h2><a class="big" href="tel:+13159827117">315.982.7117</a><p>Tell us what fell, where it is and what it's on. We'll come make it safe, then clean it up.</p><div><a class="btn go" href="tel:+13159827117">Call now</a></div></div>
+<div class="safety" style="margin-top:0"><h3>While you wait</h3><ul>
 <li>Stay clear of hanging limbs and leaning trees. They can drop without warning.</li>
 <li>If a tree is touching a power line, keep everyone away and call your utility company or 911 first.</li>
 <li>Don't try to cut wood that's under tension or pinned. It can spring loose.</li>
-<li>Take photos for your insurance company if it's safe to do so.</li></ul></div></div>
-<div class="photos"><figure><img src="../img/storm.jpg" alt="A storm-split trunk with a hanging limb" loading="lazy"><figcaption>A storm-split trunk with a hanging limb</figcaption></figure></div></div></section>
+<li>Take photos for your insurance company if it's safe to do so.</li></ul></div></div></section>
 <section class="band alt"><div class="wrap"><h2>What we handle</h2>
-<div class="items"><div><h3>Split and broken trees</h3><p>Trees cracked or split by wind, ice or lightning.</p></div><div><h3>Hanging limbs</h3><p>Broken limbs caught in the canopy, taken down safely.</p></div><div><h3>Trees on structures</h3><p>Trees on houses, garages, fences and cars removed in sections.</p></div><div><h3>Cleanup</h3><p>Wood and brush cleared so you can get back to normal.</p></div></div>
+<div class="items" style="--c:4"><div><h3>Split and broken trees</h3><p>Trees cracked or split by wind, ice or lightning.</p></div><div><h3>Hanging limbs</h3><p>Broken limbs caught in the canopy, taken down safely.</p></div><div><h3>Trees on structures</h3><p>Trees on houses, garages, fences and cars removed in sections.</p></div><div><h3>Cleanup</h3><p>Wood and brush cleared so you can get back to normal.</p></div></div>
 </div></section>
 <section class="band cta"><div class="wrap"><h2>Storm damage right now?</h2><p>Call 315.982.7117. We answer 24/7.</p><div class="row"><a class="btn go" href="../index.html#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div><p style="margin-top:18px">Rome, NY and the surrounding area. Homes and businesses.</p></div></section>
 

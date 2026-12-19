@@ -102,7 +102,8 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 </style>
 <style>
 .lead{font-size:19px;max-width:44em;color:var(--mute);margin:0}
-.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.items{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+.items div{min-height:100%}
 .items div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
 .items h3{color:var(--gt);margin-bottom:.3em}.items p{margin:0;color:var(--mute)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px;counter-reset:s}
@@ -110,10 +111,15 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 .steps div::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font:800 22px/44px Saira,sans-serif;text-align:center}
 .steps h3{font-size:21px}.steps p{margin:0;color:var(--mute)}
 .alt{background:light-dark(#ecebe4,#121a15)}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.photos{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+@media(max-width:900px){.items,.photos{--c:2!important}}@media(max-width:560px){.items,.photos{--c:1!important}}
+.callcard{background:var(--deep);color:#eef2ec;border-radius:14px;padding:clamp(24px,3vw,40px);display:grid;gap:16px;align-content:start}
+.callcard h2{color:#fff;margin:0}.callcard .big{font:800 clamp(34px,4.5vw,52px)/1 Saira,sans-serif;color:#fff;text-decoration:none}
+.callcard p{margin:0;color:#c6d3cb}
 .photos figure{margin:0}.photos img,.photos video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#000}
 .photos figcaption{font-size:15px;color:var(--mute);margin-top:8px}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split>.photos{grid-column:1/-1}
 @media(max-width:860px){.split{grid-template-columns:1fr}}
 .safety{background:#2a1d0c;color:#f6ead6;border-left:6px solid var(--amber);border-radius:8px;padding:20px 24px;margin-top:24px}
 .safety h3{color:#f3c98a}.safety ul{margin:.4em 0 0;padding-left:20px}
@@ -125,14 +131,14 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 <section class="hero" id="top"><div class="txt"><p class="crumb"><a href="../index.html">Home</a> / Excavation and hydroseeding</p><h1>Excavation and hydroseeding<span>Rome, NY and the surrounding area</span></h1><p>We dig it, drain it, grade it and grow it back. Drainage and grading work finished with topsoil and hydroseed, so your yard looks better than before we started.</p><div class="row"><a class="btn go" href="../index.html#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div></div><div class="vid"><img src="../img/excavator.jpg" alt="Mini excavator digging a drainage trench beside a house while a crew member checks grade with a laser level"></div></section>
 
 <section class="band"><div class="wrap"><h2>What we do</h2>
-<div class="items"><div><h3>Excavation</h3><p>Digging for drains, trenches and site work with a mini excavator.</p></div><div><h3>Drainage</h3><p>Drain lines and downspout piping set at the right slope to carry water away from your foundation.</p></div><div><h3>Grading</h3><p>Yards leveled and sloped so water runs where it should.</p></div><div><h3>Topsoil</h3><p>Fresh topsoil spread and graded for new lawn.</p></div><div><h3>Hydroseeding</h3><p>Seed, mulch and fertilizer sprayed in one even layer, so new grass comes in thick and fast.</p></div><div><h3>Lawn restoration</h3><p>Lawns brought back after drain work, construction or clearing.</p></div></div>
+<div class="items" style="--c:3"><div><h3>Excavation</h3><p>Digging for drains, trenches and site work with a mini excavator.</p></div><div><h3>Drainage</h3><p>Drain lines and downspout piping set at the right slope to carry water away from your foundation.</p></div><div><h3>Grading</h3><p>Yards leveled and sloped so water runs where it should.</p></div><div><h3>Topsoil</h3><p>Fresh topsoil spread and graded for new lawn.</p></div><div><h3>Hydroseeding</h3><p>Seed, mulch and fertilizer sprayed in one even layer, so new grass comes in thick and fast.</p></div><div><h3>Lawn restoration</h3><p>Lawns brought back after drain work, construction or clearing.</p></div></div>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>From trench to new lawn</h2>
 <div class="steps"><div><h3>Dig</h3><p>We excavate for the drain or regrade the area.</p></div><div><h3>Drain</h3><p>Pipe is laid and checked for slope with a laser level.</p></div><div><h3>Grade and topsoil</h3><p>The yard is backfilled, leveled and topped with fresh soil.</p></div><div><h3>Hydroseed</h3><p>Seed, mulch and fertilizer go down together for an even new lawn.</p></div></div>
 </div></section>
 <section class="band"><div class="wrap split"><div><h2>Before and after</h2><p>An overgrown lakefront slope, cleared, graded and hydroseeded. Drag to compare.</p></div>
 <figure style="margin:0"><div class="ba"><img src="../img/lawn-before.jpg" alt="Before: overgrown lakefront slope with bare trees and leaf litter" loading="lazy"><img class="after" src="../img/lawn-after.jpg" alt="After: graded and hydroseeded lakefront yard" loading="lazy"><span class="bar"></span><b class="l">Before</b><b class="r">After</b><input type="range" id="ba2" min="0" max="100" value="50" aria-label="Before and after slider, Lakefront clearing, grading and hydroseeding"></div><figcaption style="color:var(--mute);margin-top:10px">Lakefront clearing, grading and hydroseeding</figcaption></figure></div>
-<div class="photos"><figure><img src="../img/trench.jpg" alt="Drainage trench along a foundation" loading="lazy"><figcaption>Drainage trench along a foundation</figcaption></figure><figure><img src="../img/drain.jpg" alt="Downspout piped into a new drain line" loading="lazy"><figcaption>Downspout piped into a new drain line</figcaption></figure><figure><img src="../img/hydroseed.jpg" alt="Fresh hydroseed on a lakefront yard" loading="lazy"><figcaption>Fresh hydroseed on a lakefront yard</figcaption></figure><figure><img src="../img/graded.jpg" alt="Graded and ready for seed" loading="lazy"><figcaption>Graded and ready for seed</figcaption></figure><figure><img src="../img/roadside.jpg" alt="Roadside lawn repair with hydroseed" loading="lazy"><figcaption>Roadside lawn repair with hydroseed</figcaption></figure></div>
+<div class="photos" style="--c:4"><figure><img src="../img/trench.jpg" alt="Drainage trench along a foundation" loading="lazy"><figcaption>Drainage trench along a foundation</figcaption></figure><figure><img src="../img/drain.jpg" alt="Downspout piped into a new drain line" loading="lazy"><figcaption>Downspout piped into a new drain line</figcaption></figure><figure><img src="../img/hydroseed.jpg" alt="Fresh hydroseed on a lakefront yard" loading="lazy"><figcaption>Fresh hydroseed on a lakefront yard</figcaption></figure><figure><img src="../img/roadside.jpg" alt="Roadside lawn repair with hydroseed" loading="lazy"><figcaption>Roadside lawn repair with hydroseed</figcaption></figure></div>
 </div></section>
 <section class="band cta"><div class="wrap"><h2>Water where it shouldn't be?</h2><p>Tell us what's going on and we'll come take a look.</p><div class="row"><a class="btn go" href="../index.html#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div><p style="margin-top:18px">Rome, NY and the surrounding area. Homes and businesses.</p></div></section>
 

@@ -63,7 +63,8 @@ page_footer = footer.replace('src="img/', 'src="../img/').replace('href="#estima
 
 PAGE_CSS = """<style>
 .lead{font-size:19px;max-width:44em;color:var(--mute);margin:0}
-.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.items{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+.items div{min-height:100%}
 .items div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
 .items h3{color:var(--gt);margin-bottom:.3em}.items p{margin:0;color:var(--mute)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px;counter-reset:s}
@@ -71,10 +72,15 @@ PAGE_CSS = """<style>
 .steps div::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font:800 22px/44px Saira,sans-serif;text-align:center}
 .steps h3{font-size:21px}.steps p{margin:0;color:var(--mute)}
 .alt{background:light-dark(#ecebe4,#121a15)}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.photos{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+@media(max-width:900px){.items,.photos{--c:2!important}}@media(max-width:560px){.items,.photos{--c:1!important}}
+.callcard{background:var(--deep);color:#eef2ec;border-radius:14px;padding:clamp(24px,3vw,40px);display:grid;gap:16px;align-content:start}
+.callcard h2{color:#fff;margin:0}.callcard .big{font:800 clamp(34px,4.5vw,52px)/1 Saira,sans-serif;color:#fff;text-decoration:none}
+.callcard p{margin:0;color:#c6d3cb}
 .photos figure{margin:0}.photos img,.photos video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#000}
 .photos figcaption{font-size:15px;color:var(--mute);margin-top:8px}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split>.photos{grid-column:1/-1}
 @media(max-width:860px){.split{grid-template-columns:1fr}}
 .safety{background:#2a1d0c;color:#f6ead6;border-left:6px solid var(--amber);border-radius:8px;padding:20px 24px;margin-top:24px}
 .safety h3{color:#f3c98a}.safety ul{margin:.4em 0 0;padding-left:20px}
@@ -100,7 +106,8 @@ $('yr')&&($('yr').textContent=new Date().getFullYear());
 
 
 def items(rows):
-    return '<div class="items">' + "".join(f"<div><h3>{t}</h3><p>{d}</p></div>" for t, d in rows) + "</div>"
+    c = 3 if len(rows) % 3 == 0 else 4 if len(rows) % 4 == 0 else 2
+    return f'<div class="items" style="--c:{c}">' + "".join(f"<div><h3>{t}</h3><p>{d}</p></div>" for t, d in rows) + "</div>"
 
 
 def steps(rows):
@@ -114,7 +121,8 @@ def photos(rows):
             out.append(f'<figure><video src="../{src}" poster="../img/drop-poster.jpg" controls playsinline preload="none" aria-label="{cap}"></video><figcaption>{cap}</figcaption></figure>')
         else:
             out.append(f'<figure><img src="../img/{src}" alt="{cap}" loading="lazy"><figcaption>{cap}</figcaption></figure>')
-    return '<div class="photos">' + "".join(out) + "</div>"
+    c = 1 if len(out) == 1 else 3 if len(out) % 3 == 0 else 4 if len(out) % 4 == 0 else 2
+    return f'<div class="photos" style="--c:{c}">' + "".join(out) + "</div>"
 
 
 def slider(before, after, b_alt, a_alt, cap, sid):
@@ -190,7 +198,7 @@ CONTENT = {
 </div></section>
 <section class="band"><div class="wrap split"><div><h2>Before and after</h2><p>An overgrown lakefront slope, cleared, graded and hydroseeded. Drag to compare.</p></div>
 {slider("lawn-before.jpg","lawn-after.jpg","overgrown lakefront slope with bare trees and leaf litter","graded and hydroseeded lakefront yard","Lakefront clearing, grading and hydroseeding","ba2")}</div>
-{photos([("trench.jpg","Drainage trench along a foundation"),("drain.jpg","Downspout piped into a new drain line"),("hydroseed.jpg","Fresh hydroseed on a lakefront yard"),("graded.jpg","Graded and ready for seed"),("roadside.jpg","Roadside lawn repair with hydroseed")])}
+{photos([("trench.jpg","Drainage trench along a foundation"),("drain.jpg","Downspout piped into a new drain line"),("hydroseed.jpg","Fresh hydroseed on a lakefront yard"),("roadside.jpg","Roadside lawn repair with hydroseed")])}
 </div></section>
 {cta("Water where it shouldn't be?","Tell us what's going on and we'll come take a look.")}"""),
 
@@ -216,14 +224,13 @@ CONTENT = {
     search="Emergency service page for storm-damaged trees, with a large call button, what to do while waiting, and storm photos.",
     hero=hero("24/7 emergency response", "Storm damage 24/7", "Split trunks, hanging limbs and trees on fences, cars or roofs don't wait for business hours. Call us anytime and we'll come make it safe, then clean it up.", "storm.jpg", "Storm-split tree with a broken limb hanging over a fence"),
     body=f"""
-<section class="band"><div class="wrap split"><div><h2>Call anytime</h2>
-<p><a class="btn go" href="tel:+13159827117">Call 315.982.7117</a></p>
-<div class="safety"><h3>While you wait</h3><ul>
+<section class="band"><div class="wrap split">
+<div class="callcard"><h2>Call anytime, day or night</h2><a class="big" href="tel:+13159827117">315.982.7117</a><p>Tell us what fell, where it is and what it's on. We'll come make it safe, then clean it up.</p><div><a class="btn go" href="tel:+13159827117">Call now</a></div></div>
+<div class="safety" style="margin-top:0"><h3>While you wait</h3><ul>
 <li>Stay clear of hanging limbs and leaning trees. They can drop without warning.</li>
 <li>If a tree is touching a power line, keep everyone away and call your utility company or 911 first.</li>
 <li>Don't try to cut wood that's under tension or pinned. It can spring loose.</li>
-<li>Take photos for your insurance company if it's safe to do so.</li></ul></div></div>
-{photos([("storm.jpg","A storm-split trunk with a hanging limb")])}</div></section>
+<li>Take photos for your insurance company if it's safe to do so.</li></ul></div></div></section>
 <section class="band alt"><div class="wrap"><h2>What we handle</h2>
 {items([("Split and broken trees","Trees cracked or split by wind, ice or lightning."),("Hanging limbs","Broken limbs caught in the canopy, taken down safely."),("Trees on structures","Trees on houses, garages, fences and cars removed in sections."),("Cleanup","Wood and brush cleared so you can get back to normal.")])}
 </div></section>

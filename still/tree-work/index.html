@@ -102,7 +102,8 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 </style>
 <style>
 .lead{font-size:19px;max-width:44em;color:var(--mute);margin:0}
-.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.items{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+.items div{min-height:100%}
 .items div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
 .items h3{color:var(--gt);margin-bottom:.3em}.items p{margin:0;color:var(--mute)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px;counter-reset:s}
@@ -110,10 +111,15 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 .steps div::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font:800 22px/44px Saira,sans-serif;text-align:center}
 .steps h3{font-size:21px}.steps p{margin:0;color:var(--mute)}
 .alt{background:light-dark(#ecebe4,#121a15)}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.photos{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
+@media(max-width:900px){.items,.photos{--c:2!important}}@media(max-width:560px){.items,.photos{--c:1!important}}
+.callcard{background:var(--deep);color:#eef2ec;border-radius:14px;padding:clamp(24px,3vw,40px);display:grid;gap:16px;align-content:start}
+.callcard h2{color:#fff;margin:0}.callcard .big{font:800 clamp(34px,4.5vw,52px)/1 Saira,sans-serif;color:#fff;text-decoration:none}
+.callcard p{margin:0;color:#c6d3cb}
 .photos figure{margin:0}.photos img,.photos video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#000}
 .photos figcaption{font-size:15px;color:var(--mute);margin-top:8px}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split>.photos{grid-column:1/-1}
 @media(max-width:860px){.split{grid-template-columns:1fr}}
 .safety{background:#2a1d0c;color:#f6ead6;border-left:6px solid var(--amber);border-radius:8px;padding:20px 24px;margin-top:24px}
 .safety h3{color:#f3c98a}.safety ul{margin:.4em 0 0;padding-left:20px}
@@ -125,14 +131,14 @@ header nav a{position:relative;padding-block:6px;transition:color .2s}header nav
 <section class="hero" id="top"><div class="txt"><p class="crumb"><a href="../index.html">Home</a> / Tree work</p><h1>Tree work<span>Rome, NY and the surrounding area</span></h1><p>From a single limb over the roof to a whole lot cleared, we climb it, cut it and clean it up. Technical removals in tight spaces are our specialty.</p><div class="row"><a class="btn go" href="../index.html#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div></div><div class="vid"><img src="../img/climb.jpg" alt="Looking down from high in a tree, with the climber's rope hardware and the tree's shadow on the lawn below"></div></section>
 
 <section class="band"><div class="wrap"><h2>What we do</h2><p class="lead">Residential and commercial tree work, done safely and cleaned up when we leave.</p>
-<div class="items"><div><h3>Tree removal</h3><p>Whole trees taken down, including large trees and trees in tight spots.</p></div><div><h3>Technical removals</h3><p>Trees over houses, garages, fences and power lines, taken apart from the top and lowered piece by piece.</p></div><div><h3>Trimming and pruning</h3><p>Dead, low or overhanging limbs removed to keep trees healthy and clear of your roof.</p></div><div><h3>Stump grinding</h3><p>Stumps ground down so the spot can be seeded or planted.</p></div><div><h3>Land and lot clearing</h3><p>Overgrown lots and lines cleared for building, views or new lawn.</p></div><div><h3>Hazardous trees</h3><p>Leaning, cracked, dead or storm-damaged trees assessed and made safe.</p></div></div>
+<div class="items" style="--c:3"><div><h3>Tree removal</h3><p>Whole trees taken down, including large trees and trees in tight spots.</p></div><div><h3>Technical removals</h3><p>Trees over houses, garages, fences and power lines, taken apart from the top and lowered piece by piece.</p></div><div><h3>Trimming and pruning</h3><p>Dead, low or overhanging limbs removed to keep trees healthy and clear of your roof.</p></div><div><h3>Stump grinding</h3><p>Stumps ground down so the spot can be seeded or planted.</p></div><div><h3>Land and lot clearing</h3><p>Overgrown lots and lines cleared for building, views or new lawn.</p></div><div><h3>Hazardous trees</h3><p>Leaning, cracked, dead or storm-damaged trees assessed and made safe.</p></div></div>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>How a technical removal works</h2><p class="lead">When a tree can't be dropped in one piece, it comes down in sections.</p>
 <div class="steps"><div><h3>Look it over</h3><p>We check the tree, what's under it and where each piece can land.</p></div><div><h3>Climb and rig</h3><p>The climber ties in and sets ropes to control each cut.</p></div><div><h3>Piece it down</h3><p>Sections are cut and lowered or dropped exactly where planned, clear of roofs, cars and fences.</p></div><div><h3>Clean up</h3><p>Brush and wood are chipped or hauled, and the yard is raked clean.</p></div></div>
 </div></section>
 <section class="band"><div class="wrap split"><div><h2>Tight spaces, controlled drops</h2><p>Watch a pine top cut from the climber's helmet camera and dropped between the house and the truck.</p></div>
-<div class="photos"><figure><video src="../drop.mp4" poster="../img/drop-poster.jpg" controls playsinline preload="none" aria-label="Helmet camera: a pine top dropped beside a house"></video><figcaption>Helmet camera: a pine top dropped beside a house</figcaption></figure></div></div>
-<div class="photos"><figure><img src="../img/removal.jpg" alt="Spruce removal in progress" loading="lazy"><figcaption>Spruce removal in progress</figcaption></figure><figure><img src="../img/cut.jpg" alt="Cutting high in a spring pine" loading="lazy"><figcaption>Cutting high in a spring pine</figcaption></figure><figure><img src="../img/hug.jpg" alt="Some of the trees we work on are big" loading="lazy"><figcaption>Some of the trees we work on are big</figcaption></figure></div>
+<div class="photos" style="--c:1"><figure><video src="../drop.mp4" poster="../img/drop-poster.jpg" controls playsinline preload="none" aria-label="Helmet camera: a pine top dropped beside a house"></video><figcaption>Helmet camera: a pine top dropped beside a house</figcaption></figure></div></div>
+<div class="photos" style="--c:3"><figure><img src="../img/removal.jpg" alt="Spruce removal in progress" loading="lazy"><figcaption>Spruce removal in progress</figcaption></figure><figure><img src="../img/cut.jpg" alt="Cutting high in a spring pine" loading="lazy"><figcaption>Cutting high in a spring pine</figcaption></figure><figure><img src="../img/hug.jpg" alt="Some of the trees we work on are big" loading="lazy"><figcaption>Some of the trees we work on are big</figcaption></figure></div>
 </div></section>
 <section class="band cta"><div class="wrap"><h2>Have a tree that needs to come down?</h2><p>Send us a few details and we'll come take a look.</p><div class="row"><a class="btn go" href="../index.html#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div><p style="margin-top:18px">Rome, NY and the surrounding area. Homes and businesses.</p></div></section>
 
