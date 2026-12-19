@@ -26,7 +26,7 @@ def nav(prefix, est):
 
 # 1. Home page menu and "learn more" links
 home = re.sub(r'<nav aria-label="Main">.*?</nav>', nav("", "#estimate"), home, count=1)
-for slug, label in [("tree-work", "Tree work"), ("excavation-hydroseeding", "Excavation &amp; lawn restoration"), ("property-maintenance", "Property maintenance")]:
+for slug, label in [("tree-work", "Tree work"), ("property-maintenance", "Property maintenance")]:
     pat = f"<h3>{label}</h3>"
     if pat in home and f'href="{slug}/index.html" class="more"' not in home:
         i = home.index(pat)
