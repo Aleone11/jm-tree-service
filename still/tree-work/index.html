@@ -111,8 +111,21 @@ header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-cu
 .lead{font-size:19px;max-width:44em;color:var(--mute);margin:0}
 .items{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px;margin-top:32px}
 .items div{min-height:100%}
-.items div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
-.items h3{color:var(--gt);margin-bottom:.3em}.items p{margin:0;color:var(--mute)}
+.items div{position:relative;background:#12382a;color:#d9e2dc;border-radius:14px;padding:26px 24px 24px 24px;box-shadow:0 10px 24px #0002;transition:transform .25s,box-shadow .25s}
+.items div::before,.items div::after{content:"";position:absolute;width:18px;height:18px;border:3px solid #c98a3b;transition:all .3s}
+.items div::before{left:12px;top:12px;border-right:0;border-bottom:0}.items div::after{right:12px;bottom:12px;border-left:0;border-top:0}
+.items div:hover{transform:translateY(-4px);box-shadow:0 16px 32px #0003}.items div:hover::before{left:8px;top:8px;width:26px;height:26px}.items div:hover::after{right:8px;bottom:8px;width:26px;height:26px}
+.items h3{color:#e0b06a;margin:.25em 0 .35em}.items p{margin:0;color:#c6d3cb}
+.items i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#c98a3b;color:#12382a;font:800 20px/1 Saira,sans-serif;font-style:normal;margin-left:14px}
+.seasons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:32px}
+.seasons a{position:relative;min-height:340px;border-radius:16px;overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;box-shadow:0 12px 28px #0003;transition:transform .3s}
+.seasons a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.seasons a::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 15%,#0b231af2 62%)}
+.seasons a:hover{transform:translateY(-4px)}.seasons a:hover img{transform:scale(1.07)}
+.seasons span,.seasons h3,.seasons p{position:relative}
+.seasons span{align-self:flex-start;background:#c98a3b;color:#1c1306;font:800 15px/1 Saira,sans-serif;padding:7px 12px;border-radius:6px;outline:1.5px dashed #1c130680;outline-offset:-4px;transform:rotate(-3deg);margin-bottom:12px}
+.seasons h3{color:#fff;font-size:24px}.seasons p{margin:0;color:#d9e2dc;font-size:15px}
+@media(max-width:900px){.seasons{grid-template-columns:1fr 1fr}}@media(max-width:560px){.seasons{grid-template-columns:1fr}.seasons a{min-height:260px}}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px;counter-reset:s}
 .steps div{counter-increment:s;padding-top:58px;position:relative}
 .steps div::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font:800 22px/44px Saira,sans-serif;text-align:center}
@@ -138,7 +151,7 @@ header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-cu
 <section class="hero" id="top"><div class="txt"><p class="crumb"><a href="../index.html">Home</a> / Tree work</p><h1>Tree work<span>Rome, NY and the surrounding area</span></h1><p>From a single limb over the roof to a whole lot cleared, we climb it, cut it and clean it up. Technical removals in tight spaces are our specialty.</p><div class="row"><a class="btn go" href="../index.html#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div></div><div class="vid"><img src="../img/climb.jpg" alt="Looking down from high in a tree, with the climber's rope hardware and the tree's shadow on the lawn below"></div></section>
 
 <section class="band"><div class="wrap"><h2>What we do</h2><p class="lead">Residential and commercial tree work, done safely and cleaned up when we leave.</p>
-<div class="items" style="--c:3"><div><h3>Tree removal</h3><p>Whole trees taken down, including large trees and trees in tight spots.</p></div><div><h3>Technical removals</h3><p>Trees over houses, garages, fences and power lines, taken apart from the top and lowered piece by piece.</p></div><div><h3>Trimming and pruning</h3><p>Dead, low or overhanging limbs removed to keep trees healthy and clear of your roof.</p></div><div><h3>Stump grinding</h3><p>Stumps ground down so the spot can be seeded or planted.</p></div><div><h3>Land and lot clearing</h3><p>Overgrown lots and lines cleared for building, views or new lawn.</p></div><div><h3>Hazardous trees</h3><p>Leaning, cracked, dead or storm-damaged trees assessed and made safe.</p></div></div>
+<div class="items" style="--c:3"><div><i>1</i><h3>Tree removal</h3><p>Whole trees taken down, including large trees and trees in tight spots.</p></div><div><i>2</i><h3>Technical removals</h3><p>Trees over houses, garages, fences and power lines, taken apart from the top and lowered piece by piece.</p></div><div><i>3</i><h3>Trimming and pruning</h3><p>Dead, low or overhanging limbs removed to keep trees healthy and clear of your roof.</p></div><div><i>4</i><h3>Stump grinding</h3><p>Stumps ground down so the spot can be seeded or planted.</p></div><div><i>5</i><h3>Land and lot clearing</h3><p>Overgrown lots and lines cleared for building, views or new lawn.</p></div><div><i>6</i><h3>Hazardous trees</h3><p>Leaning, cracked, dead or storm-damaged trees assessed and made safe.</p></div></div>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>How a technical removal works</h2><p class="lead">When a tree can't be dropped in one piece, it comes down in sections.</p>
 <div class="steps"><div><h3>Look it over</h3><p>We check the tree, what's under it and where each piece can land.</p></div><div><h3>Climb and rig</h3><p>The climber ties in and sets ropes to control each cut.</p></div><div><h3>Piece it down</h3><p>Sections are cut and lowered or dropped exactly where planned, clear of roofs, cars and fences.</p></div><div><h3>Clean up</h3><p>Brush and wood are chipped or hauled, and the yard is raked clean.</p></div></div>
