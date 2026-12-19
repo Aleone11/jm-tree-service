@@ -218,7 +218,7 @@ CONTENT = {
 "property-maintenance": dict(
     title="Property maintenance", desc="Lawn mowing, hedge trimming, mulching, brush clearing, gutter and roof cleaning, and seasonal cleanups and snow services in Rome, NY.",
     search="Service page for year-round property maintenance: mowing, trimming, mulching, cleanups, gutter and roof cleaning, and winter snow services, organized by season.",
-    hero=hero("", "Property maintenance", "One crew for the whole year: mowing and trimming in summer, cleanups in spring and fall, and snow and ice in winter.", "lakefront.jpg", "Lakefront yard with tall trees and a dock"),
+    hero=hero("", "Property maintenance", "One crew for the whole year: mowing and trimming in summer, cleanups in spring and fall, and snow and ice in winter.", "truck.jpg", "Black J&amp;M Tree Service &amp; Property Maintenance pickup truck"),
     body=f"""
 <section class="band"><div class="wrap"><h2>What we do</h2>
 {items([("Lawn mowing","Regular mowing to keep your yard sharp all season."),("Hedge and shrub trimming","Hedges and shrubs shaped and kept in check."),("Mulching","Fresh mulch for beds and around trees."),("Brush clearing","Overgrowth and brush cut back and hauled off."),("Gutter cleaning","Gutters cleared so water drains the way it should."),("House and roof cleaning","Exterior and roof cleaning to keep your property looking its best.")])}

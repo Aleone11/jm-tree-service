@@ -152,7 +152,7 @@ header nav a:hover::after,header nav a:focus-visible::after{right:1px;bottom:0;o
   <div class="grid">
     <article><img src="img/removal.jpg" alt="Crew member in helmet and hi-vis clearing around a spruce being taken down" loading="lazy"><div class="body"><h3>Tree work</h3><ul><li>Tree removal, including technical removals over houses</li><li>Trimming and pruning</li><li>Stump grinding</li><li>Land and lot clearing</li><li>Hazardous and storm-damaged trees</li></ul></div></article>
     <article><img src="img/excavator.jpg" alt="Mini excavator digging a drainage trench beside a house while a crew member checks grade with a laser level" loading="lazy"><div class="body"><h3>Excavation &amp; lawn restoration</h3><ul><li>Excavation and drainage</li><li>Grading and topsoil</li><li>Hydroseeding</li><li>Lawn restoration after drain work</li></ul><p class="note">Hydroseeding sprays seed, mulch and fertilizer in one even layer, so new lawns come in thicker and faster than hand-spread seed.</p></div></article>
-    <article><img src="img/graded.jpg" alt="Leveled lakefront yard with tall trees kept in place" loading="lazy"><div class="body"><h3>Property maintenance</h3><ul><li>Lawn mowing</li><li>Hedge and shrub trimming</li><li>Mulching</li><li>Brush clearing</li><li>Gutter, house and roof cleaning</li></ul></div></article>
+    <article><img src="img/truck.jpg" alt="Black J&amp;M Tree Service &amp; Property Maintenance pickup truck" loading="lazy"><div class="body"><h3>Property maintenance</h3><ul><li>Lawn mowing</li><li>Hedge and shrub trimming</li><li>Mulching</li><li>Brush clearing</li><li>Gutter, house and roof cleaning</li></ul></div></article>
   </div>
 </div></section>
 
@@ -326,7 +326,7 @@ show(cur);
 $('pb').addEventListener('click',()=>{$('ss').checked=true});
 
 // gallery
-const G=[['truck.jpg','Look for the black truck'],['hydroseed.jpg','Fresh hydroseed on a lakefront yard'],['drain.jpg','Downspout piped into a new drain line'],['trench.jpg','Drainage trench along a foundation'],['roof-clear.jpg','Two feet of snow cleared from a roof'],['onsite.jpg','On site for a commercial ice dam job'],['lakefront.jpg','Graded lakefront yard, tall trees kept'],['roof-strip.jpg','Roof cleared down to the shingles'],['roadside.jpg','Roadside lawn repair with hydroseed'],['climb.jpg','The view from the top of a removal']];
+const G=[['graded.jpg','Lawn restoration: graded and ready for seed'],['hydroseed.jpg','Fresh hydroseed on a lakefront yard'],['drain.jpg','Downspout piped into a new drain line'],['trench.jpg','Drainage trench along a foundation'],['roof-clear.jpg','Two feet of snow cleared from a roof'],['onsite.jpg','On site for a commercial ice dam job'],['lakefront.jpg','Graded lakefront yard, tall trees kept'],['roof-strip.jpg','Roof cleared down to the shingles'],['roadside.jpg','Roadside lawn repair with hydroseed'],['climb.jpg','The view from the top of a removal']];
 const st=$('strip');st.innerHTML=G.map(g=>`<figure><img src="img/${g[0]}" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join('');
 const step=d=>st.scrollBy({left:d*(st.firstElementChild.offsetWidth+14),behavior:'smooth'});
 $('gp').onclick=()=>step(-1);$('gn').onclick=()=>step(1);
