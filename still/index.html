@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>J&amp;M Tree Service</title>
-<meta name="claude:search" content="Website for a small-town tree service and property maintenance company. Visitors see tree removal, ice dam steaming, hydroseeding and seasonal services, drag before-and-after photo sliders, and request a free estimate. Rugged outdoor look in forest green, black and off-white with real job photos and a looping treetop video.">
+<meta name="claude:search" content="One-stop tree removal, land clearing and excavation company site. Website for a small-town tree service and property maintenance company. Visitors see tree removal, ice dam steaming, hydroseeding and seasonal services, drag before-and-after photo sliders, and request a free estimate. Rugged outdoor look in forest green, black and off-white with real job photos and a looping treetop video.">
 <meta name="description" content="J&M Tree Service & Property Maintenance in Rome, NY. Tree removal, storm cleanup, ice dam steaming, excavation, hydroseeding and seasonal property care for homes and businesses.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira:wght@600;800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
@@ -76,7 +76,7 @@ header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-cu
 </style>
 <header><div class="wrap">
   <a class="logo" href="#top" aria-label="J&amp;M Tree Service home"><img id="logo" src="img/logo.png" alt="J&amp;M Tree Service &amp; Property Maintenance"></a>
-  <nav aria-label="Main"><a href="tree-work/index.html">Tree work</a><a href="ice-dams/index.html">Ice dams</a><a href="excavation-hydroseeding/index.html">Excavation &amp; hydroseeding</a><a href="property-maintenance/index.html">Property care</a><a href="storm-damage/index.html">Storm 24/7</a></nav>
+  <nav aria-label="Main"><a href="tree-work/index.html">Tree work</a><a href="land-clearing/index.html">Land clearing</a><a href="excavation-hydroseeding/index.html">Excavation</a><a href="storm-damage/index.html">Storm 24/7</a><a href="ice-dams/index.html">Ice dams</a><a href="property-maintenance/index.html">Property care</a></nav>
   <a class="btn go" href="tel:+13159827117">Call 315.982.7117</a>
   <button class="menu" id="mb" aria-expanded="false" aria-label="Open menu">Menu</button>
 </div></header>
@@ -97,8 +97,8 @@ header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-cu
 <section class="hero" id="top">
   <div class="txt">
     <a class="storm" href="tel:+13159827117">Storm damage? 24/7 emergency response</a>
-    <h1>Tree service &amp; property maintenance<span>Rome, NY and the surrounding area</span></h1>
-    <p>Technical tree removals, storm cleanup, ice dam steaming, excavation and hydroseeding. For homes and businesses, done by a local crew that climbs, cuts and cleans up.</p>
+    <h1>One crew. Start to finish.<span>Tree removal, land clearing &amp; excavation &middot; Rome, NY</span></h1>
+    <p>From high-risk, hazardous tree removal and land clearing to excavation, drainage and a finished lawn, J&amp;M handles the whole job, so you're not hiring and coordinating three different companies.</p>
     <div class="row"><a class="btn go" href="#estimate">Get a free estimate</a><a class="btn ghost" href="tel:+13159827117">Call 315.982.7117</a></div>
   </div>
   <div class="vid">
@@ -106,6 +106,80 @@ header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-cu
     <small>The view from the top of a removal</small>
   </div>
 </section>
+
+<style>
+.flow{background:var(--bg)}
+.flow .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px;counter-reset:f}
+.flow figure{margin:0;counter-increment:f;position:relative}
+.flow img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+.flow figure::before{content:counter(f);position:absolute;left:12px;top:12px;width:44px;height:44px;border-radius:50%;background:#c98a3b;color:#1c1306;font:800 22px/44px Saira,sans-serif;text-align:center;box-shadow:0 4px 0 #94601f}
+.flow figcaption{margin-top:12px}
+.flow figcaption b{display:block;font:800 26px/1.1 Saira,sans-serif;color:var(--gt)}
+.flow figcaption span{color:var(--mute);font-size:16px}
+.flow .why{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:30px;padding:20px 24px;background:#12382a;color:#eef2ec;border-radius:12px;font-weight:600}
+.flow .why span::before{content:"\2713  ";color:#e0b06a}
+@media(max-width:900px){.flow .steps{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band flow" id="process"><div class="wrap">
+  <h2>We do it all, so you don't have to coordinate it all</h2>
+  <p style="color:var(--mute);max-width:44em;margin:0">Most jobs take a tree company, an excavator and a landscaper. With J&amp;M it's one call, one crew and one schedule, which saves you time and money in the long run.</p>
+  <div class="steps">
+    <figure><img src="img/removal.jpg" alt="Crew member in helmet and hi-vis taking down a spruce" loading="lazy"><figcaption><b>Remove</b><span>Hazardous and high-risk trees taken down safely.</span></figcaption></figure>
+    <figure><img src="img/cleared.jpg" alt="Lakefront slope cleared of brush with big trees kept" loading="lazy"><figcaption><b>Clear</b><span>Brush, lots and slopes cleared and hauled off.</span></figcaption></figure>
+    <figure><img src="img/excavator.jpg" alt="Mini excavator digging a drainage trench beside a house" loading="lazy"><figcaption><b>Dig &amp; drain</b><span>Excavation, drainage and grading done right.</span></figcaption></figure>
+    <figure><img src="img/hydroseed.jpg" alt="Freshly hydroseeded lakefront yard" loading="lazy"><figcaption><b>Finish</b><span>Topsoil and hydroseed: the finishing touch.</span></figcaption></figure>
+  </div>
+  <div class="why"><span>One company, start to finish</span><span>No middleman</span><span>Homes &amp; businesses</span><span>24/7 storm response</span></div>
+</div></section>
+
+
+<style>
+.ba{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/3;background:#222;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none;box-shadow:0 0 8px #0008}
+.ba .bar::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #0006}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba b{position:absolute;top:12px;background:#000b;color:#fff;font-size:14px;padding:4px 10px;border-radius:4px}
+.ba .l{left:12px}.ba .r{right:12px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.pair figure{margin:0}.pair figcaption{color:var(--mute);margin-top:10px}
+@media(max-width:760px){.pair{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Drag to see the difference</h2>
+  <p style="color:var(--mute);max-width:40em;margin:0">Two real jobs, photographed before and after from the same spot.</p>
+  <div class="pair">
+    <figure><div class="ba"><img src="img/roof-before.jpg" alt="Before: thick ice dam and icicles along a roof edge" loading="lazy"><img class="after" src="img/roof-after.jpg" alt="After: roof edge cleared of most ice" loading="lazy"><span class="bar"></span><b class="l">Before</b><b class="r">After</b><input type="range" id="ba1" min="0" max="100" value="50" aria-label="Before and after slider, ice dam job"></div><figcaption>Ice dam removal on a commercial building</figcaption></figure>
+    <figure><div class="ba"><img src="img/lawn-before.jpg" alt="Before: overgrown lakefront slope with bare trees and leaf litter" loading="lazy"><img class="after" src="img/lawn-after.jpg" alt="After: graded and hydroseeded lakefront yard" loading="lazy"><span class="bar"></span><b class="l">Before</b><b class="r">After</b><input type="range" id="ba2" min="0" max="100" value="50" aria-label="Before and after slider, lakefront yard"></div><figcaption>Lakefront slope cleared, graded and finished with hydroseed</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.svc{background:var(--deep);color:#eef2ec}
+.svc h2{color:#fff}
+.svc .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px}
+.svc article{background:#0b2a1f;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.svc article img,.svc article video{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc .body{padding:22px}
+.svc h3{color:#8fdcb4}
+.svc ul{margin:0;padding-left:20px;display:grid;gap:6px;color:#d9e2dc}
+.svc .more{display:inline-block;margin-top:16px;color:#8fdcb4;font-weight:600}.svc .more::after{content:' \2192'}
+.svc .note{margin-top:14px;font-size:15px;color:#b9c7bf}
+@media(max-width:1180px){.svc .grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.svc .grid{grid-template-columns:1fr}}
+</style>
+<section class="band svc" id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <p style="color:#c6d3cb;max-width:42em;margin:0">From high-risk tree removal to the last rake of topsoil. Residential and commercial.</p>
+  <div class="grid">
+    <article><img src="img/removal.jpg" alt="Crew member in helmet and hi-vis clearing around a spruce being taken down" loading="lazy"><div class="body"><h3>Tree work</h3><ul><li>High-risk, hazardous residential removals</li><li>Technical removals over houses</li><li>Trimming and pruning</li><li>Stump grinding</li></ul><a href="tree-work/index.html" class="more">More about tree work</a></div></article>
+    <article><img src="img/cleared.jpg" alt="Lakefront slope cleared of brush with the big trees kept" loading="lazy"><div class="body"><h3>Land clearing</h3><ul><li>Lots and acreage</li><li>Brush and undergrowth</li><li>Lakefront and view clearing</li><li>Finished with grading and seed</li></ul><a href="land-clearing/index.html" class="more">More about land clearing</a></div></article>
+    <article><img src="img/excavator.jpg" alt="Mini excavator digging a drainage trench beside a house while a crew member checks grade with a laser level" loading="lazy"><div class="body"><h3>Excavation &amp; drainage</h3><ul><li>Drain lines and downspout piping</li><li>Trenching and site work</li><li>Grade checked with a laser level</li></ul><a href="excavation-hydroseeding/index.html" class="more">More about excavation</a></div></article>
+    <article><img src="img/hydroseed.jpg" alt="Freshly hydroseeded lakefront yard under tall trees" loading="lazy"><div class="body"><h3>Lawn restoration</h3><ul><li>Grading and topsoil</li><li>Hydroseeding</li></ul><p class="note">The finishing touch on our clearing and excavation jobs, so every job ends with a lawn, not bare dirt.</p><a href="excavation-hydroseeding/index.html" class="more">More about lawn restoration</a></div></article>
+  </div>
+  <p style="margin:28px 0 0;color:#c6d3cb">Also: <a href="ice-dams/index.html" style="color:#e0b06a">ice dam steaming</a> &middot; <a href="property-maintenance/index.html" style="color:#e0b06a">property care</a> &middot; <a href="storm-damage/index.html" style="color:#e0b06a">24/7 storm response</a></p>
+</div></section>
 
 <style>
 .ice{background:light-dark(#e7eef0,#101b1f)}
@@ -131,53 +205,6 @@ header nav a:hover::after,header nav a:focus-visible::after,header nav a[aria-cu
     </ul>
     <div class="row" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn go" href="#estimate" data-svc="Ice dam removal">Sign up for seasonal roof clearing</a><a class="btn ghost" href="tel:+13159827117">Call now</a></div>
     <p style="margin-top:18px"><a href="ice-dams/index.html" style="font-weight:600">More about ice dam removal &#8594;</a></p>
-  </div>
-</div></section>
-
-<style>
-.ba{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/3;background:#222;user-select:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
-.ba .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none;box-shadow:0 0 8px #0008}
-.ba .bar::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #0006}
-.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.ba b{position:absolute;top:12px;background:#000b;color:#fff;font-size:14px;padding:4px 10px;border-radius:4px}
-.ba .l{left:12px}.ba .r{right:12px}
-.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
-.pair figure{margin:0}.pair figcaption{color:var(--mute);margin-top:10px}
-@media(max-width:760px){.pair{grid-template-columns:1fr}}
-</style>
-<section class="band"><div class="wrap">
-  <h2>Drag to see the difference</h2>
-  <p style="color:var(--mute);max-width:40em;margin:0">Two real jobs, photographed before and after from the same spot.</p>
-  <div class="pair">
-    <figure><div class="ba"><img src="img/roof-before.jpg" alt="Before: thick ice dam and icicles along a roof edge" loading="lazy"><img class="after" src="img/roof-after.jpg" alt="After: roof edge cleared of most ice" loading="lazy"><span class="bar"></span><b class="l">Before</b><b class="r">After</b><input type="range" id="ba1" min="0" max="100" value="50" aria-label="Before and after slider, ice dam job"></div><figcaption>Ice dam removal on a commercial building</figcaption></figure>
-    <figure><div class="ba"><img src="img/lawn-before.jpg" alt="Before: overgrown lakefront slope with bare trees and leaf litter" loading="lazy"><img class="after" src="img/lawn-after.jpg" alt="After: graded and hydroseeded lakefront yard" loading="lazy"><span class="bar"></span><b class="l">Before</b><b class="r">After</b><input type="range" id="ba2" min="0" max="100" value="50" aria-label="Before and after slider, lakefront yard"></div><figcaption>Lakefront clearing, grading and hydroseeding</figcaption></figure>
-  </div>
-</div></section>
-
-<style>
-.svc{background:var(--deep);color:#eef2ec}
-.svc h2{color:#fff}
-.svc .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px}
-.svc article{background:#0b2a1f;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
-.svc article img,.svc article video{width:100%;aspect-ratio:4/3;object-fit:cover}
-.svc .body{padding:22px}
-.svc h3{color:#8fdcb4}
-.svc ul{margin:0;padding-left:20px;display:grid;gap:6px;color:#d9e2dc}
-.svc .more{display:inline-block;margin-top:16px;color:#8fdcb4;font-weight:600}.svc .more::after{content:' \2192'}
-.svc .note{margin-top:14px;font-size:15px;color:#b9c7bf}
-@media(max-width:1180px){.svc .grid{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.svc .grid{grid-template-columns:1fr}}
-</style>
-<section class="band svc" id="services"><div class="wrap">
-  <h2>What we do</h2>
-  <p style="color:#c6d3cb;max-width:42em;margin:0">From the top of the tree to the last rake of topsoil. Residential and commercial.</p>
-  <div class="grid">
-    <article><img src="img/removal.jpg" alt="Crew member in helmet and hi-vis clearing around a spruce being taken down" loading="lazy"><div class="body"><h3>Tree work</h3><ul><li>Tree removal, including technical removals over houses</li><li>Trimming and pruning</li><li>Stump grinding</li><li>Land and lot clearing</li><li>Hazardous and storm-damaged trees</li></ul><a href="tree-work/index.html" class="more">More about tree work</a></div></article>
-    <article><img src="img/excavator.jpg" alt="Mini excavator digging a drainage trench beside a house while a crew member checks grade with a laser level" loading="lazy"><div class="body"><h3>Drainage &amp; excavation</h3><ul><li>Drain lines and downspout piping</li><li>Trenching and site work</li><li>Grade checked with a laser level</li></ul><a href="excavation-hydroseeding/index.html" class="more">More about drainage</a></div></article>
-    <article><img src="img/hydroseed.jpg" alt="Freshly hydroseeded lakefront yard under tall trees" loading="lazy"><div class="body"><h3>Lawn restoration</h3><ul><li>Grading and topsoil</li><li>Hydroseeding</li><li>New lawns after drain work or clearing</li></ul><p class="note">Hydroseeding sprays seed, mulch and fertilizer in one even layer, so new lawns come in thicker and faster than hand-spread seed.</p><a href="excavation-hydroseeding/index.html" class="more">More about lawn restoration</a></div></article>
-    <article><img src="img/truck.jpg" alt="Black J&amp;M Tree Service &amp; Property Maintenance pickup truck" loading="lazy"><div class="body"><h3>Property maintenance</h3><ul><li>Lawn mowing</li><li>Hedge and shrub trimming</li><li>Mulching</li><li>Brush clearing</li><li>Gutter, house and roof cleaning</li></ul><a href="property-maintenance/index.html" class="more">More about property maintenance</a></div></article>
   </div>
 </div></section>
 

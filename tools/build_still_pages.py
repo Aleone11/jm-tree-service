@@ -12,10 +12,11 @@ home = (ROOT / "index.html").read_text()
 
 PAGES = [
     ("tree-work", "Tree work"),
-    ("ice-dams", "Ice dams"),
-    ("excavation-hydroseeding", "Excavation & hydroseeding"),
-    ("property-maintenance", "Property care"),
+    ("land-clearing", "Land clearing"),
+    ("excavation-hydroseeding", "Excavation"),
     ("storm-damage", "Storm 24/7"),
+    ("ice-dams", "Ice dams"),
+    ("property-maintenance", "Property care"),
 ]
 
 
@@ -166,10 +167,10 @@ CONTENT = {
 "tree-work": dict(
     title="Tree work", desc="Tree removal, technical removals over houses, trimming and pruning, stump grinding and land clearing in Rome, NY and the surrounding area.",
     search="Service page for tree removal, technical removals over houses, trimming, stump grinding and lot clearing, with job photos and a helmet-camera video.",
-    hero=hero("", "Tree work", "From a single limb over the roof to a whole lot cleared, we climb it, cut it and clean it up. Technical removals in tight spaces are our specialty.", "climb.jpg", "Looking down from high in a tree, with the climber's rope hardware and the tree's shadow on the lawn below"),
+    hero=hero("", "Tree work", "High-risk, hazardous residential removals are what we do best. We climb it, rig it, cut it and clean it up, and if the ground needs work after, the same crew finishes the job.", "climb.jpg", "Looking down from high in a tree, with the climber's rope hardware and the tree's shadow on the lawn below"),
     body=f"""
 <section class="band"><div class="wrap"><h2>What we do</h2><p class="lead">Residential and commercial tree work, done safely and cleaned up when we leave.</p>
-{items([("Tree removal","Whole trees taken down, including large trees and trees in tight spots."),("Technical removals","Trees over houses, garages, fences and power lines, taken apart from the top and lowered piece by piece."),("Trimming and pruning","Dead, low or overhanging limbs removed to keep trees healthy and clear of your roof."),("Stump grinding","Stumps ground down so the spot can be seeded or planted."),("Land and lot clearing","Overgrown lots and lines cleared for building, views or new lawn."),("Hazardous trees","Leaning, cracked, dead or storm-damaged trees assessed and made safe.")])}
+{items([("Tree removal","Whole trees taken down, including large trees and trees in tight spots."),("Technical removals","Trees over houses, garages, fences and power lines, taken apart from the top and lowered piece by piece."),("Trimming and pruning","Dead, low or overhanging limbs removed to keep trees healthy and clear of your roof."),("Stump grinding","Stumps ground down so the spot can be seeded or planted."),("Hazardous trees","High-risk, leaning, cracked, dead or storm-damaged trees near homes, assessed and taken down safely."),("Land and lot clearing","Whole lots, lines and slopes cleared. <a href=\"../land-clearing/index.html\" style=\"color:#e0b06a\">See land clearing</a>")])}
 </div></section>
 <section class="band alt"><div class="wrap"><h2>How a technical removal works</h2><p class="lead">When a tree can't be dropped in one piece, it comes down in sections.</p>
 {steps([("Look it over","We check the tree, what's under it and where each piece can land."),("Climb and rig","The climber ties in and sets ropes to control each cut."),("Piece it down","Sections are cut and lowered or dropped exactly where planned, clear of roofs, cars and fences."),("Clean up","Brush and wood are chipped or hauled, and the yard is raked clean.")])}
@@ -198,10 +199,27 @@ CONTENT = {
 </div></section>
 {cta("Get on the winter list","Sign up for seasonal roof clearing, or call if the ice is already building.")}"""),
 
+"land-clearing": dict(
+    title="Land clearing", desc="Land and lot clearing in Rome, NY: overgrown lots, brush, slopes, view clearing and tree removal, finished with grading and hydroseeding.",
+    search="Service page for land and lot clearing, explaining the clear, grade and seed process with a before-and-after lakefront slider and job photos.",
+    hero=hero("", "Land clearing", "Overgrown lot, brush-choked slope or a view you can't see anymore? We clear it, haul it, grade it and finish it with a new lawn. One crew, start to finish.", "cleared.jpg", "Lakefront slope cleared of brush and undergrowth with the big trees kept"),
+    body=f"""
+<section class="band"><div class="wrap"><h2>What we clear</h2><p class="lead">Residential and commercial land, cleared the right way and left ready for whatever comes next.</p>
+{items([("Lots and acreage","Overgrown land cleared for building, parking, gardens or a new lawn."),("Brush and undergrowth","Thick brush, saplings and invasive growth cut out and hauled away."),("View clearing","Lakefront and hillside views opened up while the trees worth keeping stay."),("Tree removal","Trees taken down as part of the clearing, including hazardous ones near the house."),("Stumps","Stumps ground down so the ground can be graded."),("The finish","Graded, topsoiled and hydroseeded, so the job ends with a lawn, not bare dirt.")])}
+</div></section>
+<section class="band alt"><div class="wrap"><h2>One crew, start to finish</h2><p class="lead">No hiring a tree company, then an excavator, then a landscaper. We do it all, so nothing falls through the cracks.</p>
+{steps([("Clear","Brush, saplings and unwanted trees cut and hauled off."),("Remove","Hazardous trees taken down safely, stumps ground."),("Grade","The ground leveled and sloped so water runs where it should."),("Finish","Topsoil and hydroseed for a lawn that comes in thick.")])}
+</div></section>
+<section class="band"><div class="wrap split"><div><h2>Before and after</h2><p>A lakefront slope full of brush and leaf litter, cleared, graded and hydroseeded. Drag to compare.</p></div>
+{slider("lawn-before.jpg","lawn-after.jpg","overgrown lakefront slope","cleared, graded and hydroseeded lakefront yard","Lakefront clearing, start to finish","ba3")}</div>
+{photos([("cleared.jpg","Slope cleared, big trees kept"),("graded.jpg","Graded and ready for seed"),("hydroseed.jpg","Finished with hydroseed")])}
+</div></section>
+{cta("Land you want to use again?","Tell us what you've got and we'll come walk it with you.")}"""),
+
 "excavation-hydroseeding": dict(
-    title="Excavation and hydroseeding", desc="Excavation, drainage, grading, topsoil, hydroseeding and lawn restoration in Rome, NY and the surrounding area.",
+    title="Excavation and lawn restoration", desc="Excavation, drainage, grading, topsoil, hydroseeding and lawn restoration in Rome, NY and the surrounding area.",
     search="Service page for excavation, drainage, grading and hydroseeding, showing the dig-to-new-lawn process with a before-and-after yard slider and job photos.",
-    hero=hero("", "Excavation and hydroseeding", "We dig it, drain it, grade it and grow it back. Drainage and grading work finished with topsoil and hydroseed, so your yard looks better than before we started.", "excavator.jpg", "Mini excavator digging a drainage trench beside a house while a crew member checks grade with a laser level"),
+    hero=hero("", "Excavation and lawn restoration", "We dig it, drain it and grade it, then finish every job with topsoil and hydroseed. The lawn is the finishing touch, so your yard looks better than before we started.", "excavator.jpg", "Mini excavator digging a drainage trench beside a house while a crew member checks grade with a laser level"),
     body=f"""
 <section class="band"><div class="wrap"><h2>What we do</h2>
 {items([("Excavation","Digging for drains, trenches and site work with a mini excavator."),("Drainage","Drain lines and downspout piping set at the right slope to carry water away from your foundation."),("Grading","Yards leveled and sloped so water runs where it should."),("Topsoil","Fresh topsoil spread and graded for new lawn."),("Hydroseeding","Seed, mulch and fertilizer sprayed in one even layer, so new grass comes in thick and fast."),("Lawn restoration","Lawns brought back after drain work, construction or clearing.")])}
